@@ -4,6 +4,7 @@
 
 **Commits:**
 
+- upgrade central-publishing to 0.12.0 from 0.11.0 ([bd906e2](https://github.com/networknt/light-graphql-4j/commit/bd906e2c9b14e2ac60ed16085d677f9f03afa000)) (by Steve Hu)
 - upgrade to version 2.4.2 before release in patch branch ([5ce2e21](https://github.com/networknt/light-graphql-4j/commit/5ce2e210b751b2e929cc313f78f79ad515ec419f)) (by Steve Hu)
 - upgrade jackson to 2.22.4 from 2.22.3 ([4e8e785](https://github.com/networknt/light-graphql-4j/commit/4e8e7854be74c95b5fead6dba39e743a2ee79a63)) (by Steve Hu)
 
