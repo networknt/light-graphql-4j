@@ -1,5 +1,12 @@
 # Change Log
 
+## [2.4.2](https://github.com/networknt/light-graphql-4j/tree/2.4.2) (2026-12-11)
+
+**Commits:**
+
+- upgrade to version 2.4.2 before release in patch branch ([5ce2e21](https://github.com/networknt/light-graphql-4j/commit/5ce2e210b751b2e929cc313f78f79ad515ec419f)) (by Steve Hu)
+- upgrade jackson to 2.22.4 from 2.22.3 ([4e8e785](https://github.com/networknt/light-graphql-4j/commit/4e8e7854be74c95b5fead6dba39e743a2ee79a63)) (by Steve Hu)
+
 ## [2.4.1](https://github.com/networknt/light-graphql-4j/tree/2.4.1) (2026-10-11)
 
 **Commits:**
